@@ -43,12 +43,12 @@ const string TITLE_TEXT
 
 ## クラス
 3. ### 命名規則
-クラス名は変数の時と同じく、単語の頭を大文字にする。その前にｃを付ける
+クラス名は変数の時と同じく、単語の頭を大文字にする。その後ろにBaseを付ける
 
 ```
-class cEnemy
+class EnemyBase
 
-cEnemy Enemy
+EnemyBase Enemy
 ```
 ## 列挙体
 1. ### 命名規則
